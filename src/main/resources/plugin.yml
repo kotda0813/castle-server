@@ -1,0 +1,18 @@
+name: CastleCore
+version: 0.1.0
+main: dev.sho.castle.CastleCore
+description: Mini Castle test server core for Minecraft 1.8.9
+commands:
+  castle:
+    description: Show Castle bed and streak status
+    usage: /castle
+    aliases: [minicastle]
+  ac:
+    description: Anticheat status and control
+    usage: /ac [reset|strict on|off]
+  simlag:
+    description: Simulate a lag spike by freezing the main thread
+    usage: /simlag [seconds]
+  nicktest:
+    description: Broadcast a fake join message for nick-checker testing
+    usage: /nicktest
